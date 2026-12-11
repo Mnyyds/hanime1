@@ -1,0 +1,16 @@
+{
+  "id": "hanime1",
+  "name": "Hanime1",
+  "version": "1.0.8",
+  "description": "分类视频 · 在线搜索 · 多清晰度",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": ["hanime123.one", "www.hanime123.one", "vdownload.hembed.com", "r.jina.ai"],
+  "capabilities": ["search"],
+  "aliases": ["hanime1.me", "www.hanime1.me", "hanime123.one", "www.hanime123.one"],
+  "baseUrl": "https://www.hanime123.one",
+  "allowEmptyCatalog": true,
+  "noHostRotation": true,
+  "browserFingerprint": true
+}
